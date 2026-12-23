@@ -1,0 +1,1 @@
+nextjs deals with server side routing not client side for which we use async function and the data that is fetch is await nd store in response 

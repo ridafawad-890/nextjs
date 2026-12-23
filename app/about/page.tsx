@@ -9,7 +9,7 @@ export default function AboutPage() {
                 <div className="grid items-center gap-8 mb-12 md:grid-cols-2">
                     <div className="relative h-[300px] w-full">
                         <img
-                            src="https://images.pexels.com/photos/36444550/pexels-photo-36444550.png"
+                            src="https://tse1.mm.bing.net/th/id/OIP.u8u_1aCoUkeSuaBJhcQVtwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
                             alt="PrintForge Community - A group of makers collaborating on 3D printing projects"
                             width="350"
                         />
